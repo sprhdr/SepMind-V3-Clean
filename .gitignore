@@ -1,0 +1,5 @@
+venv/
+*.h5
+*.dylib
+__pycache__/
+.ipynb_checkpoints/
